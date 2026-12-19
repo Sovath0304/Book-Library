@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Library Management</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Book Library Management</h1>
+
+      <form id="bookForm">
+        <input
+          id="bookId"
+          type="number"
+          min="1"
+          placeholder="Book ID"
+          required
+        />
+        <input id="title" type="text" placeholder="Book title" required />
+        <input id="author" type="text" placeholder="Author" required />
+        <select id="category" required>
+          <option value="">Select category</option>
+          <option>Novel</option>
+          <option>Science</option>
+          <option>History</option>
+          <option>Technology</option>
+        </select>
+        <button type="submit" id="saveButton">Add Book</button>
+      </form>
+
+      <div class="scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Title</th>
+              <th>Author</th>
+              <th>Category</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+    </main>
+
+    <script src="Library.js"></script>
+  </body>
+</html>
