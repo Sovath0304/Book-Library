@@ -1,4 +1,3 @@
-// Data stored in an array of objects
 let books = [
   {
     id: 1,
@@ -9,7 +8,7 @@ let books = [
 
 ];
 
-let editIndex = -1; // -1 means we are adding, not editing
+let editIndex = -1; 
 
 const form = document.getElementById("bookForm");
 const bookId = document.getElementById("bookId");
@@ -19,7 +18,6 @@ const category = document.getElementById("category");
 const saveButton = document.getElementById("saveButton");
 const tableBody = document.getElementById("tableBody");
 
-// Load data from the array into the table
 function loadTable() {
   tableBody.innerHTML = "";
   books.forEach(function (book, index) {
@@ -40,7 +38,7 @@ function loadTable() {
 
 // Add and Update
 form.addEventListener("submit", function (event) {
-  event.preventDefault(); // stop the page from reloading
+  event.preventDefault(); 
 
   const book = {
     id: Number(bookId.value),
@@ -67,7 +65,6 @@ form.addEventListener("submit", function (event) {
   loadTable();
 });
 
-// Edit: put the row's data back into the form
 function editBook(index) {
   const book = books[index];
   bookId.value = book.id;
@@ -79,11 +76,10 @@ function editBook(index) {
   title.focus();
 }
 
-// Delete
 function deleteBook(index) {
   if (!confirm("Delete " + books[index].title + "?")) return;
   books.splice(index, 1);
-  resetForm(); // indexes change after delete, so leave edit mode
+  resetForm(); 
   loadTable();
 }
 
