@@ -2,11 +2,11 @@
 let books = [
   {
     id: 1,
-    title: "Clean Code",
-    author: "Robert C. Martin",
-    category: "Technology",
+    title: "Btth",
+    author: "Phin Sovath",
+    category: "Novel",
   },
-  { id: 2, title: "Sapiens", author: "Yuval Noah Harari", category: "History" },
+
 ];
 
 let editIndex = -1; // -1 means we are adding, not editing
